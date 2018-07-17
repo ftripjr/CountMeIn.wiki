@@ -24,9 +24,9 @@ A user opens the app when they want to find an organization to volunteer with an
 ## Tuesday - Start Coding
 [List of tasks needed to be complete before you can start user testing]
 - Delegation of Tasks
--- Firebase Login 
--- Google Maps API
--- Storyboard view of App
+  - Firebase Login 
+  - Mapping API
+  - Storyboard view of App
 - Paper Prototyping of App
 - Coding for Key Features
 
