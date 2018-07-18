@@ -17,8 +17,6 @@ A user opens the app when they want to find an organization to volunteer with an
   * address -> String
   * phone -> String?
   * email -> String?
-
-We're still unsure of how to implement the user's choice to reach these orgs.
 ​
 ## Views
 [What custom views do we need to create? Include pictures of your prototypes/sketches!]
